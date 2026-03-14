@@ -1,0 +1,52 @@
+.hero {
+  min-height: 100vh;
+  position: relative;
+  color: white;
+}
+
+.overlay {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 1199px;
+  padding: 191px 189px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  text-align: center;
+}
+
+.year {
+  font-size: 152.87px;
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: -130px;
+}
+
+.title {
+  font-size: 200px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 6px;
+  font-family: "MADE Coachella", serif;
+  margin-bottom: -5px;
+}
+.subtitle {
+  font-size: 45px;
+  font-weight: 600;
+  font-family: "SVN-Gotham", serif;
+  margin-bottom: -5px;
+}
+
+.desc {
+  font-size: 20px;
+  font-weight: 400;
+  font-family: "SVN-Gotham", serif;
+  opacity: 0.8;
+}
